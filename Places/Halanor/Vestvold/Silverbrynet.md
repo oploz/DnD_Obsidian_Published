@@ -1,0 +1,1 @@
+Destroyed village, home to [[Renato - Player]]

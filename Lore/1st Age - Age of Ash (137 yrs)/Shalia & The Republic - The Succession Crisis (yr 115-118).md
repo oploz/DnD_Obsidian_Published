@@ -1,0 +1,3 @@
+**The Succession Crisis (Years 115-118)** erupted when the Republic backed a claimant to rule Goldmeadow, one of Shalia's wealthiest cities. The resulting proxy war spread across three city-states before exhaustion forced a compromise. The Republic gained permanent embassy quarters in exchange for accepting a neutral candidate, but the conflict left the Shalian cities more divided than ever.
+
+#Lore 

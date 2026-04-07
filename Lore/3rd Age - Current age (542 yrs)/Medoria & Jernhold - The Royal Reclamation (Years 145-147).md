@@ -1,0 +1,3 @@
+**The Royal Reclamation (Years 145-147)** occurred when a new Medorian king attempted to reassert direct royal control over the profitable mines. Guild coalitions, now supported by neighboring regions seeking to weaken Medoria, fought the Royal Army to a standstill. International mediation granted Jernhold internal autonomy within Medoria's borders, though most observers expect formal independence within a generation.
+
+#Lore 

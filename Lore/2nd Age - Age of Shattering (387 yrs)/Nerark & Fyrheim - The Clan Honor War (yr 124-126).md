@@ -1,0 +1,3 @@
+**The Clan Honor War (Years 124-126)** started during a harsh winter when desperate Fyrheim raiders took Nerark cattle to feed their families. Nerark's demand for compensation was met with clan defiance, leading to Nerark siege of border strongholds. The conflict ended only when clan elders mediated an exhausted peace, establishing the "Cattle Compact"—formal rules for raid compensation that both sides occasionally honor.
+
+#Lore 

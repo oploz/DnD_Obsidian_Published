@@ -1,0 +1,3 @@
+**The Poisoned Springs (Years 102-104)** began when Valmorr copper mines contaminated the headwaters feeding Bikurta's most sacred river. Bikurtan priests led "cleansing armies" to destroy the offending mining equipment, prompting Valmorr military response. Peace required Valmorr to install expensive water filtration systems while Bikurta paid compensation for destroyed property—an arrangement that pleased neither side.
+
+#Lore 

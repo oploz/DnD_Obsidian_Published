@@ -1,0 +1,3 @@
+**The Alchemical Waste Crisis (Years 15-18)** erupted when Bikurtan priests discovered that Valmorr's magical industries had been secretly dumping alchemical byproducts near the border. As sacred wildlife began displaying disturbing mutations, Bikurta declared religious war against the "defilement." International arbitration forced extensive Valmorr cleanup and reparations, while strict environmental treaties pushed Valmorr industry away from the border.
+
+#Lore 

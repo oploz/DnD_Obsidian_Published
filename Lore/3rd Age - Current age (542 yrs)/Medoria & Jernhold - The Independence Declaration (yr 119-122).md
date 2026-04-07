@@ -1,0 +1,3 @@
+**The Independence Declaration (Years 119-122)** saw young guild leaders proclaim Jernhold an autonomous duchy governed by guild councils rather than royal appointees. The resulting three-year insurgency featured guild militias holding fortified mining cities against Medorian siege. Exhaustion on both sides led to "Special Administrative Region" status for Jernhold—quasi-independence that satisfied neither crown nor guilds.
+
+#Lore 

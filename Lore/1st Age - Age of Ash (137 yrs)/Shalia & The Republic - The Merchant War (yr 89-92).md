@@ -1,0 +1,3 @@
+**The Merchant War (Years 89-92)** began when [[Republic]] traders established fortified "trading posts" deep in [[Shalia]]n territory. What appeared to be commercial ventures revealed themselves as military outposts when Republic soldiers began patrolling local trade routes. The Shalian city-states, normally rivals, united to besiege these settlements. After three years of conflict, the Treaty of Golden Rivers forced Republic withdrawal but granted them exclusive trading privileges—a compromise that satisfied neither side.
+
+#Lore 

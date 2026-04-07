@@ -1,0 +1,292 @@
+{
+  "main": {
+    "id": "45271c32b10f1934",
+    "type": "split",
+    "children": [
+      {
+        "id": "f3e152c9de848f85",
+        "type": "tabs",
+        "dimension": 39.78328173374613,
+        "children": [
+          {
+            "id": "6dc0703af0053173",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Abilities/PlayerGiven/Wild Magic.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Wild Magic"
+            }
+          },
+          {
+            "id": "337879a3e62b564e",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "empty",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "90db054f248846b8",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "empty",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "d4fce1a95ee5962f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DM-Preplanned events.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DM-Preplanned events"
+            }
+          },
+          {
+            "id": "a0d0e7c7ba7a418f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DM-Tables/Encounters.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Encounters"
+            }
+          }
+        ]
+      },
+      {
+        "id": "669b6e439d4c06a9",
+        "type": "tabs",
+        "dimension": 60.216718266253864,
+        "children": [
+          {
+            "id": "aa6b46c8b8342047",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Places/Halanor/Brudmose/Brudmose.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Brudmose"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0b0303fd1a523306",
+    "type": "split",
+    "children": [
+      {
+        "id": "e387c118c80c37fa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d59771f9390e375",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ac90b3a063c7e0c3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a80b056787817c98",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "304c1e9ebb6e4905",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe535d5311ba8758",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddd5474e3026a125",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Statblocks/NPC/Grunhilda.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Grunhilda"
+            }
+          },
+          {
+            "id": "c1a72fc2654efcd7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Lore/Ignavor.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Ignavor"
+            }
+          },
+          {
+            "id": "b55380f76409a359",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "45faa34706699967",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Statblocks/Enemies/Fornassax's Army/⭐⭐⭐Half-Dragon Brute.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of ⭐⭐⭐Half-Dragon Brute"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "9d59771f9390e375",
+  "lastOpenFiles": [
+    "Places/Halanor/Brudmose/Brudmose.md",
+    "People/Arthen Drakel.md",
+    "People/Alrik III.md",
+    "Abilities/PlayerGiven/Wild Magic.md",
+    "6ed6f3e41be0b00a/45299d8f37890267/850bbfea16b4a8dc/2e02dcaee482d424.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/fd0fbe182f0c8da6/bc7afaa5ffa87aad.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/fd0fbe182f0c8da6/341b12a3bf95e012.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/fd0fbe182f0c8da6/3d8b0590edbd51e9.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/7e30cf7baf65ec53/df734055d63203e2.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/7e30cf7baf65ec53/b626bf6eccad0fd5.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/7e30cf7baf65ec53/28988bb8c976002e.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/7e30cf7baf65ec53/86cbe32e9bc3b048.md",
+    "6ed6f3e41be0b00a/38adf17383a72359/7e30cf7baf65ec53/4baa135de1732fe3.md",
+    "Abilities/a0619400cce7584b/64887144c7949f73.md",
+    "Abilities/a0619400cce7584b",
+    "97b0091618e84b0e/638e6348c56b9dc8/fe72e78dab788d63.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/f8ed23f3610a71f2.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/e3b0cd2238cf662d.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/e21eebfab81fe340.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/d40d9d7b35841c6c.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/cb06de04665930ba.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/c9732f8bfc5a5b1c.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/c57490e06245903c.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/bbebda57748ff6cb.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/aaf14f87156442c0.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/6d047ada7e2709fb.md",
+    "97b0091618e84b0e/638e6348c56b9dc8/6c594a0f2f82a57e.md",
+    "97b0091618e84b0e/638e6348c56b9dc8",
+    "97b0091618e84b0e/67b6e921d8b44671",
+    "97b0091618e84b0e/463449053a5374c9",
+    "97b0091618e84b0e",
+    "DM-Items/638e6348c56b9dc8",
+    "DM-Items/463449053a5374c9",
+    "DM-Items/67b6e921d8b44671",
+    "6ed6f3e41be0b00a/38adf17383a72359/fd0fbe182f0c8da6",
+    "6ed6f3e41be0b00a/38adf17383a72359/7e30cf7baf65ec53",
+    "Lore/Lore Timeline.canvas",
+    "Storyline/Storyline.canvas",
+    "Halanor+(1).png",
+    "Untitled.canvas"
+  ]
+}

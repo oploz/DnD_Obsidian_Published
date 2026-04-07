@@ -1,0 +1,2 @@
+Capitol: 
+	[[Ghurazad]]

@@ -1,0 +1,3 @@
+**The Great Strike (Years 94-96)** erupted when Medoria's crown dramatically increased mining taxes. The united Jernhold guilds refused payment and seized control of the mines with their armed workers. After Medorian troops failed to break the strikes, compromise taxation levels were negotiated, giving the guilds unprecedented autonomy in labor matters and establishing them as a legitimate political force.
+
+#Lore 

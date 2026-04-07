@@ -1,0 +1,3 @@
+**The Blessed Trees Incident (Years 127-129)** occurred when Valmorr logging operations clearcut buffer forests, exposing Bikurta's sacred groves to industrial acid rain. Bikurtan eco-warriors began sabotaging logging camps while Valmorr border guards retaliated against "religious terrorists." Resolution required replanting the buffer zone and establishing a joint forest management council, creating the first cooperative environmental institutions between the neighbors.
+
+#Lore 

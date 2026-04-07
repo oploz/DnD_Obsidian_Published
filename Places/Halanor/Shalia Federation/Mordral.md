@@ -1,0 +1,1 @@
+Member state of the [[Shalia Federation]]
